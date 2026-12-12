@@ -8,7 +8,7 @@ I'm interested in the business areas behind the software and in test automation,
 
 🌐 **Portfolio:** [raitz-enzo.github.io/SitePessoal](https://raitz-enzo.github.io/SitePessoal/)
 &nbsp;·&nbsp; 💼 **LinkedIn:** [in/enzo-raitz](https://www.linkedin.com/in/enzo-raitz-384717203)
-&nbsp;·&nbsp; ✉️ **Email:** [enzoraitz25@gmail.com](mailto:enzoraitz25@gmail.com)
+&nbsp;·&nbsp; ✉️ **Email:** [enzoraitz12@gmail.com](mailto:enzoraitz12@gmail.com)
 
 ## Featured projects
 
