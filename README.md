@@ -2,7 +2,7 @@
 
 **QA Analyst for retail systems** · Software Engineering student
 
-I work on testing for a retail ERP, including point-of-sale (POS) workflows. Day to day, I plan and run functional and end-to-end tests, validate APIs with Postman, automate flows with UFT, and support customer acceptance testing. I care about business rules as much as the code.
+I'm a QA Analyst testing a retail ERP and its point-of-sale (POS) workflows. Day to day, I plan and run functional, regression and end-to-end tests, automate desktop UI tests with Python, Pytest and Pywinauto (plus UFT for regressions), validate APIs with Postman, query PostgreSQL and IBM Db2 to build test data and check results, track defects in Jira, and support customer acceptance testing. I care about business rules as much as the code.
 
 I'm interested in the business areas behind the software and in test automation, which is where I want to grow. I'm also starting to publish projects that combine QA and applied AI, such as MCP tools and agents that generate test cases.
 
@@ -31,11 +31,11 @@ My portfolio in plain HTML and CSS: responsive, light/dark theme without JavaScr
 
 ## Skills
 
-- **Quality and testing:** test plans and scripts, functional, regression and end-to-end testing, API testing, UAT, acceptance criteria
-- **Tools:** Postman, UFT, Git and GitHub, VS Code
-- **Development:** HTML, CSS, JavaScript, React
+- **Quality and testing:** test plans and scripts, functional, regression and end-to-end testing, desktop UI automation, API testing, test data with SQL, UAT, acceptance criteria, defect tracking
+- **Tools:** Python, Pytest, Pywinauto, UFT, Postman, SQL (PostgreSQL, IBM Db2), Jira, Git and GitHub, VS Code
+- **Development:** Python, HTML, CSS, JavaScript, React
 - **Domain:** ERP, point of sale (POS), retail
-- **Languages:** Portuguese (native), English (upper-intermediate)
+- **Languages:** Portuguese (native), English (advanced)
 
 ## Education
 
